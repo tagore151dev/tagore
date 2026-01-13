@@ -11,8 +11,8 @@ export default function Footer() {
           <div className="md:col-span-2">
             <h3 className="text-2xl font-serif font-semibold mb-4">Tagore</h3>
             <p className="text-cream-200 text-sm leading-relaxed max-w-md">
-              AI That Doesn't Just Think—It Delivers. We build intelligent systems that solve real problems, 
-              cut costs by millions, and transform how businesses operate.
+              AI That Doesn&apos;t Just Think—It Delivers. We build intelligent systems that solve real problems, 
+              cut costs by millions, and transform how organizations operate.
             </p>
             <div className="flex items-center space-x-4 mt-6">
               <a href="mailto:hello@tagore.ai" className="text-cream-200 hover:text-cream-50 transition-colors">

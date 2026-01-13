@@ -12,7 +12,7 @@ const caseStudies = [
     industry: 'Legal',
     title: 'RAG Agent Saves Law Firm $340K Annually',
     challenge: 'A mid-sized law firm was spending 18+ hours per attorney per week searching through case files, precedents, and internal documents.',
-    solution: 'Built a Retrieval-Augmented Generation (RAG) agent trained on the firm\'s proprietary knowledge base.',
+    solution: 'Built a Retrieval-Augmented Generation (RAG) agent trained on the firm&apos;s proprietary knowledge base.',
     results: ['18 hours per week saved per attorney', '$340K in annual cost savings', '34% improvement in research accuracy', '85% faster information retrieval'],
     category: 'automation'
   },
@@ -125,7 +125,7 @@ export default function Portfolio() {
           Real Projects. Real Results. Real ROI.
         </AnimatedText>
         <p className="text-xl text-sage-700 text-center mb-16 max-w-3xl mx-auto">
-          See how we've helped organizations across industries deploy AI that delivers measurable impact.
+          See how we&apos;ve helped organizations across industries deploy AI that delivers measurable impact.
         </p>
 
         <FadeInSection className="mb-16">
@@ -215,7 +215,7 @@ export default function Portfolio() {
         <FadeInSection className="mt-24 bg-sage-900 text-cream-50 p-12 rounded-sm text-center">
           <h2 className="text-4xl font-serif mb-6">Ready to See Similar Results?</h2>
           <p className="text-xl text-cream-200 mb-8 max-w-2xl mx-auto">
-            Every project starts with understanding your unique challenges. Let's discuss what's possible for your organization.
+            Every project starts with understanding your unique challenges. Let&apos;s discuss what&apos;s possible for your organization.
           </p>
           <Link 
             href="/contact" 
